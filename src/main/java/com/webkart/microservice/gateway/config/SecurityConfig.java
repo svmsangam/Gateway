@@ -15,6 +15,7 @@ public class SecurityConfig {
             "/swagger-ui.html",
             "/aggregate/**",
             "/swagger-resources/**",
+            "/actuator/**",
             "/api-docs/**"
     };
 
